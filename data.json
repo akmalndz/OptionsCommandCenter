@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24 18:25 CT",
-  "generated_ts": "2026-12-24T18:25:21.256999-06:00",
-  "session_name": "AFTER HOURS",
-  "session_trade": false,
-  "session_advice": "Market closed. Plan tomorrow.",
+  "generated_at": "2026-12-25 13:28 CT",
+  "generated_ts": "2026-12-25T13:28:12.212914-06:00",
+  "session_name": "POWER WINDOW",
+  "session_trade": true,
+  "session_advice": "Best entries. Institutional window.",
   "market": {
     "price": 141.83,
     "prev_close": 140.81,
     "change": 1.02,
     "change_pct": 0.72,
     "volume": 116821516,
-    "avg_vol": 232216390,
+    "avg_vol": 232675095,
     "vol_ratio": 0.5,
     "vol_20ma": 263.2,
     "week52h": 243.37,
@@ -40,34 +40,34 @@
       "bull": "True",
       "bear": "False",
       "label": "BULL",
-      "detail": "HLC3>135.3 \u00b7 KAMA\u2191 \u00b7 ER0.27",
-      "kama_val": 135.26,
-      "er": 0.27
+      "detail": "HLC3>135.3 \u00b7 KAMA\u2191 \u00b7 ER0.28",
+      "kama_val": 135.28,
+      "er": 0.277
     },
     "rsi": {
       "bull": false,
-      "bear": true,
-      "label": "BEAR",
-      "detail": "RSI 88\u219283 OB REJECT",
-      "rsi_val": 82.6,
-      "rsi_prev": 88.3
+      "bear": false,
+      "label": "OB",
+      "detail": "RSI 88 \u00b7 wait 45/55",
+      "rsi_val": 88.3,
+      "rsi_prev": 84.4
     },
     "macd_combo": {
       "bull": false,
       "bear": false,
       "label": "WAIT",
-      "detail": "MACD +0.397 \u00b7 RSI83",
-      "macd_h": 0.397,
-      "rsi_val": 82.6
+      "detail": "MACD +0.461 \u00b7 RSI88",
+      "macd_h": 0.461,
+      "rsi_val": 88.3
     },
     "divergence": {
-      "divergence_type": "hidden_bear",
-      "label": "Hidden Bear (strong)",
-      "detail": "P\u2193 RSI\u2191 50\u219272",
-      "strength": "strong",
+      "divergence_type": null,
+      "label": "None",
+      "detail": "",
+      "strength": null,
       "confirms_bull": false,
-      "confirms_bear": true,
-      "exit_warning_bull": true,
+      "confirms_bear": false,
+      "exit_warning_bull": false,
       "exit_warning_bear": false
     }
   },
@@ -95,13 +95,13 @@
     },
     "h4": {
       "label": "4H",
-      "e8": 138.5,
-      "e21": 136.3,
-      "e50": 144.39,
-      "rsi": 77.2,
-      "macd_h": 1.931,
+      "e8": 138.62,
+      "e21": 136.35,
+      "e50": 144.41,
+      "rsi": 77.5,
+      "macd_h": 1.966,
       "macd_h_prev": 1.966,
-      "vol_ratio": 1.82,
+      "vol_ratio": 0.8,
       "hh_hl": false,
       "above_cloud": false,
       "below_cloud": false,
@@ -111,19 +111,19 @@
       "macd_turning_bear": false,
       "rsi_expansion_bull": true,
       "rsi_expansion_bear": false,
-      "vol_expanded": true,
+      "vol_expanded": false,
       "rsi_above_50": true
     },
     "h1": {
       "label": "1H",
-      "e8": 140.91,
-      "e21": 138.99,
-      "e50": 136.38,
-      "rsi": 82.6,
-      "macd_h": 0.397,
-      "macd_h_prev": 0.461,
-      "vol_ratio": 0.54,
-      "hh_hl": true,
+      "e8": 140.65,
+      "e21": 138.7,
+      "e50": 136.15,
+      "rsi": 88.3,
+      "macd_h": 0.461,
+      "macd_h_prev": 0.453,
+      "vol_ratio": 0.8,
+      "hh_hl": false,
       "above_cloud": true,
       "below_cloud": false,
       "fast_bull": true,
@@ -143,7 +143,7 @@
       "rsi": 58.4,
       "macd_h": -0.232,
       "macd_h_prev": -0.194,
-      "vol_ratio": 0.74,
+      "vol_ratio": 1.14,
       "hh_hl": false,
       "above_cloud": true,
       "below_cloud": false,
@@ -260,9 +260,9 @@
   },
   "options": {
     "expiry": "2027-01-22",
-    "dte": 29,
+    "dte": 28,
     "iv_30": 48.0,
-    "exp_move": 19.19,
+    "exp_move": 18.86,
     "calls": [
       {
         "strike": 125.0,
@@ -430,8 +430,8 @@
       "move_to_be": 9.12,
       "move_to_be_pct": 6.43,
       "approx_delta": 0.39,
-      "daily_theta": 0.206,
-      "days_to_danger": 8,
+      "daily_theta": 0.21,
+      "days_to_danger": 7,
       "move_for_2x": 15.26,
       "move_for_2x_pct": 10.76,
       "max_loss": 595.0,
@@ -454,8 +454,8 @@
       "move_to_be": 7.98,
       "move_to_be_pct": 5.63,
       "approx_delta": 0.44,
-      "daily_theta": 0.206,
-      "days_to_danger": 8,
+      "daily_theta": 0.209,
+      "days_to_danger": 7,
       "move_for_2x": 13.98,
       "move_for_2x_pct": 9.86,
       "max_loss": 615.0,
@@ -469,39 +469,39 @@
   },
   "news": [
     {
-      "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength \u2014 Says Hyperscaler Capex Is Th",
-      "published": "Thu, 24 Dec 2026 23:27",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss",
-      "sentiment": "bear"
+      "title": "The 3 Best Stocks to Buy Before the New Year",
+      "published": "Fri, 25 Dec 2026 18:49",
+      "link": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/?.tsrc=rss",
+      "sentiment": "bull"
     },
     {
-      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spe",
-      "published": "Thu, 24 Dec 2026 22:24",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss",
+      "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia\u2019s",
+      "published": "Fri, 25 Dec 2026 18:36",
+      "link": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh&.tsrc=rss",
       "sentiment": "neut"
     },
     {
-      "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
-      "published": "Thu, 24 Dec 2026 22:20",
-      "link": "https://www.fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027/?.tsrc=rss",
+      "title": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
+      "published": "Fri, 25 Dec 2026 18:20",
+      "link": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
       "sentiment": "neut"
     },
     {
-      "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
-      "published": "Thu, 24 Dec 2026 22:17",
-      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning?.tsrc=rss",
-      "sentiment": "neut"
+      "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. ",
+      "published": "Fri, 25 Dec 2026 16:05",
+      "link": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/?.tsrc=rss",
+      "sentiment": "bull"
     },
     {
-      "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
-      "published": "Thu, 24 Dec 2026 21:20",
-      "link": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/?.tsrc=rss",
+      "title": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
+      "published": "Fri, 25 Dec 2026 15:57",
+      "link": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/?.tsrc=rss",
       "sentiment": "bull"
     }
   ],
   "alignment": {
     "call_count": 2,
-    "put_count": 1,
+    "put_count": 0,
     "max_signals": 4,
     "call_reasons": [
       {
@@ -509,15 +509,15 @@
         "pass": true
       },
       {
-        "text": "S2 KAMA: HLC3>135.3 \u00b7 KAMA\u2191 \u00b7 ER0.27",
+        "text": "S2 KAMA: HLC3>135.3 \u00b7 KAMA\u2191 \u00b7 ER0.28",
         "pass": true
       },
       {
-        "text": "S3 RSI: RSI 88\u219283 OB REJECT",
+        "text": "S3 RSI: RSI 88 \u00b7 wait 45/55",
         "pass": false
       },
       {
-        "text": "S4 MACD: MACD +0.397 \u00b7 RSI83",
+        "text": "S4 MACD: MACD +0.461 \u00b7 RSI88",
         "pass": false
       }
     ],
@@ -527,15 +527,15 @@
         "pass": false
       },
       {
-        "text": "S2 KAMA: HLC3>135.3 \u00b7 KAMA\u2191 \u00b7 ER0.27",
+        "text": "S2 KAMA: HLC3>135.3 \u00b7 KAMA\u2191 \u00b7 ER0.28",
         "pass": false
       },
       {
-        "text": "S3 RSI: RSI 88\u219283 OB REJECT",
-        "pass": true
+        "text": "S3 RSI: RSI 88 \u00b7 wait 45/55",
+        "pass": false
       },
       {
-        "text": "S4 MACD: MACD +0.397 \u00b7 RSI83",
+        "text": "S4 MACD: MACD +0.461 \u00b7 RSI88",
         "pass": false
       }
     ],
@@ -553,12 +553,8 @@
         "pass": null
       },
       {
-        "text": "Session: AFTER HOURS",
-        "pass": false
-      },
-      {
-        "text": "Divergence: Hidden Bear (strong) \u2014 EXIT WARNING",
-        "pass": false
+        "text": "Session: POWER WINDOW",
+        "pass": true
       }
     ],
     "put_context": [
@@ -575,31 +571,27 @@
         "pass": null
       },
       {
-        "text": "Session: AFTER HOURS",
-        "pass": false
-      },
-      {
-        "text": "Divergence: Hidden Bear (strong) \u2014 confirms",
+        "text": "Session: POWER WINDOW",
         "pass": true
       }
     ],
     "h1_div": {
-      "divergence_type": "hidden_bear",
-      "label": "Hidden Bear (strong)",
-      "detail": "P\u2193 RSI\u2191 50\u219272",
-      "strength": "strong",
+      "divergence_type": null,
+      "label": "None",
+      "detail": "",
+      "strength": null,
       "confirms_bull": false,
-      "confirms_bear": true,
-      "exit_warning_bull": true,
+      "confirms_bear": false,
+      "exit_warning_bull": false,
       "exit_warning_bear": false
     }
   },
   "verdict": {
-    "verdict": "AFTER HOURS \u2014 NO TRADES",
-    "bias": "WAIT",
-    "explanation": "Market closed. Plan tomorrow.",
-    "trade_idea": "Next: Power Window 1:00 PM CT.",
-    "level": "none"
+    "verdict": "CALL \u2014 WATCH (2/4)",
+    "bias": "BULL",
+    "explanation": "2/4 signals. $500 size.",
+    "trade_idea": "$145C 2027-01-22 @ $5.95 | BE $150.95 | need +6.43%",
+    "level": "watch"
   },
   "candles": [
     {
@@ -617,7 +609,7 @@
       "high": 142.43,
       "low": 142.29,
       "close": 142.37,
-      "volume": 947896,
+      "volume": 947895,
       "bull": false
     },
     {
