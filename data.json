@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-31 14:58 CT",
-  "generated_ts": "2026-12-31T14:58:16.807880-06:00",
-  "session_name": "CLOSING PUSH",
-  "session_trade": true,
-  "session_advice": "Final push. Exit if down.",
+  "generated_at": "2026-12-31 15:08 CT",
+  "generated_ts": "2026-12-31T15:08:48.434052-06:00",
+  "session_name": "AFTER HOURS",
+  "session_trade": false,
+  "session_advice": "Market closed. Plan tomorrow.",
   "market": {
-    "price": 134.99,
+    "price": 134.85,
     "prev_close": 136.67,
-    "change": -1.68,
-    "change_pct": -1.23,
-    "volume": 114905475,
+    "change": -1.82,
+    "change_pct": -1.33,
+    "volume": 135548292,
     "avg_vol": 233776552,
-    "vol_ratio": 0.49,
-    "vol_20ma": 245.3,
+    "vol_ratio": 0.58,
+    "vol_20ma": 246.4,
     "week52h": 243.37,
     "week52l": 118.25,
     "atr": 6.09,
@@ -21,16 +21,16 @@
     "id_low": 133.91
   },
   "spy": {
-    "price": 722.99,
-    "e50": 732.48,
+    "price": 723.37,
+    "e50": 732.49,
     "bull": false
   },
   "signals": {
     "ichimoku": {
       "bull": false,
-      "bear": false,
-      "label": "IN CLOUD",
-      "detail": "$135.0\u2013$137.2",
+      "bear": true,
+      "label": "BEAR",
+      "detail": "Below cloud \u00b7 T<135.3",
       "tenkan": 134.71,
       "kijun": 135.28,
       "cloud_top": 137.19,
@@ -42,23 +42,23 @@
       "label": "BEAR",
       "detail": "HLC3<135.7 \u00b7 KAMA\u2193 \u00b7 ER0.16",
       "kama_val": 135.66,
-      "er": 0.161
+      "er": 0.165
     },
     "rsi": {
       "bull": false,
       "bear": false,
       "label": "OS",
-      "detail": "RSI 22 \u00b7 wait 45/55",
-      "rsi_val": 21.6,
+      "detail": "RSI 21 \u00b7 wait 45/55",
+      "rsi_val": 21.2,
       "rsi_prev": 23.5
     },
     "macd_combo": {
       "bull": false,
       "bear": false,
       "label": "WAIT",
-      "detail": "MACD -0.282 \u00b7 RSI22",
-      "macd_h": -0.282,
-      "rsi_val": 21.6
+      "detail": "MACD -0.294 \u00b7 RSI21",
+      "macd_h": -0.294,
+      "rsi_val": 21.2
     },
     "divergence": {
       "divergence_type": null,
@@ -74,13 +74,13 @@
   "timeframes": {
     "daily": {
       "label": "DAILY",
-      "e8": 137.53,
-      "e21": 140.26,
-      "e50": 157.74,
-      "rsi": 58.9,
-      "macd_h": 2.501,
+      "e8": 137.51,
+      "e21": 140.25,
+      "e50": 157.73,
+      "rsi": 58.8,
+      "macd_h": 2.493,
       "macd_h_prev": 2.946,
-      "vol_ratio": 0.47,
+      "vol_ratio": 0.55,
       "hh_hl": false,
       "above_cloud": false,
       "below_cloud": true,
@@ -95,13 +95,13 @@
     },
     "h4": {
       "label": "4H",
-      "e8": 136.99,
-      "e21": 136.99,
-      "e50": 142.66,
-      "rsi": 37.3,
-      "macd_h": -0.151,
+      "e8": 136.95,
+      "e21": 136.97,
+      "e50": 142.65,
+      "rsi": 36.8,
+      "macd_h": -0.165,
       "macd_h_prev": 0.03,
-      "vol_ratio": 0.41,
+      "vol_ratio": 0.46,
       "hh_hl": false,
       "above_cloud": false,
       "below_cloud": true,
@@ -116,13 +116,13 @@
     },
     "h1": {
       "label": "1H",
-      "e8": 135.16,
-      "e21": 136.6,
-      "e50": 136.98,
-      "rsi": 21.6,
-      "macd_h": -0.282,
+      "e8": 135.12,
+      "e21": 136.59,
+      "e50": 136.97,
+      "rsi": 21.2,
+      "macd_h": -0.294,
       "macd_h_prev": -0.378,
-      "vol_ratio": 0.62,
+      "vol_ratio": 0.83,
       "hh_hl": false,
       "above_cloud": false,
       "below_cloud": true,
@@ -137,13 +137,13 @@
     },
     "m15": {
       "label": "15M",
-      "e8": 134.64,
-      "e21": 134.8,
-      "e50": 135.89,
-      "rsi": 55.2,
-      "macd_h": 0.17,
+      "e8": 134.59,
+      "e21": 134.78,
+      "e50": 135.88,
+      "rsi": 52.6,
+      "macd_h": 0.156,
       "macd_h_prev": 0.147,
-      "vol_ratio": 1.06,
+      "vol_ratio": 1.53,
       "hh_hl": false,
       "above_cloud": false,
       "below_cloud": false,
@@ -153,7 +153,7 @@
       "macd_turning_bear": false,
       "rsi_expansion_bull": false,
       "rsi_expansion_bear": false,
-      "vol_expanded": false,
+      "vol_expanded": true,
       "rsi_above_50": true
     }
   },
@@ -261,208 +261,208 @@
   "options": {
     "expiry": "2027-01-29",
     "dte": 29,
-    "iv_30": 51.5,
-    "exp_move": 19.6,
+    "iv_30": 50.9,
+    "exp_move": 19.35,
     "calls": [
       {
         "strike": 115.0,
         "price": 21.9,
-        "bid": 21.3,
-        "ask": 22.2,
-        "iv": 56.9,
+        "bid": 20.85,
+        "ask": 21.9,
+        "iv": 54.1,
         "volume": 9,
         "oi": 254
       },
       {
         "strike": 120.0,
-        "price": 17.75,
-        "bid": 17.55,
-        "ask": 17.75,
-        "iv": 55.0,
-        "volume": 350,
+        "price": 17.34,
+        "bid": 17.1,
+        "ask": 17.65,
+        "iv": 53.7,
+        "volume": 351,
         "oi": 1110
       },
       {
         "strike": 125.0,
         "price": 14.1,
-        "bid": 13.7,
-        "ask": 14.0,
-        "iv": 52.9,
+        "bid": 13.45,
+        "ask": 13.7,
+        "iv": 51.6,
         "volume": 114,
         "oi": 2398
       },
       {
         "strike": 130.0,
-        "price": 10.82,
-        "bid": 10.45,
-        "ask": 10.65,
-        "iv": 51.5,
-        "volume": 395,
+        "price": 10.3,
+        "bid": 10.25,
+        "ask": 10.5,
+        "iv": 50.9,
+        "volume": 400,
         "oi": 2093
       },
       {
         "strike": 135.0,
-        "price": 7.73,
-        "bid": 7.7,
-        "ask": 7.8,
-        "iv": 50.2,
-        "volume": 1262,
+        "price": 7.65,
+        "bid": 7.5,
+        "ask": 7.7,
+        "iv": 50.4,
+        "volume": 1280,
         "oi": 4047
       },
       {
         "strike": 140.0,
-        "price": 5.52,
-        "bid": 5.5,
-        "ask": 5.55,
-        "iv": 49.6,
-        "volume": 3061,
+        "price": 5.47,
+        "bid": 5.3,
+        "ask": 5.5,
+        "iv": 49.7,
+        "volume": 3072,
         "oi": 3491
       },
       {
         "strike": 145.0,
-        "price": 3.8,
-        "bid": 3.8,
-        "ask": 3.9,
-        "iv": 49.5,
-        "volume": 1826,
+        "price": 3.69,
+        "bid": 3.65,
+        "ask": 3.75,
+        "iv": 48.8,
+        "volume": 1868,
         "oi": 6210
       },
       {
         "strike": 150.0,
-        "price": 2.6,
-        "bid": 2.58,
-        "ask": 2.58,
-        "iv": 48.7,
-        "volume": 3133,
+        "price": 2.5,
+        "bid": 2.45,
+        "ask": 2.53,
+        "iv": 48.6,
+        "volume": 3207,
         "oi": 7842
       }
     ],
     "puts": [
       {
         "strike": 150.0,
-        "price": 17.5,
-        "bid": 17.3,
-        "ask": 17.65,
-        "iv": 49.3,
-        "volume": 226,
+        "price": 17.55,
+        "bid": 17.6,
+        "ask": 17.9,
+        "iv": 50.4,
+        "volume": 227,
         "oi": 784
       },
       {
         "strike": 145.0,
-        "price": 13.99,
-        "bid": 13.35,
-        "ask": 13.85,
-        "iv": 49.2,
-        "volume": 58,
+        "price": 14.05,
+        "bid": 13.6,
+        "ask": 14.3,
+        "iv": 51.6,
+        "volume": 60,
         "oi": 1030
       },
       {
         "strike": 140.0,
         "price": 10.4,
-        "bid": 10.3,
-        "ask": 10.5,
-        "iv": 49.3,
-        "volume": 376,
+        "bid": 10.55,
+        "ask": 10.75,
+        "iv": 50.4,
+        "volume": 377,
         "oi": 2312
       },
       {
         "strike": 135.0,
-        "price": 7.7,
-        "bid": 7.65,
-        "ask": 7.7,
-        "iv": 49.9,
-        "volume": 1042,
+        "price": 7.95,
+        "bid": 7.75,
+        "ask": 7.95,
+        "iv": 50.4,
+        "volume": 1053,
         "oi": 2964
       },
       {
         "strike": 130.0,
-        "price": 5.47,
-        "bid": 5.35,
-        "ask": 5.5,
-        "iv": 50.7,
-        "volume": 1207,
+        "price": 5.58,
+        "bid": 5.5,
+        "ask": 5.65,
+        "iv": 51.3,
+        "volume": 1225,
         "oi": 4137
       },
       {
         "strike": 125.0,
-        "price": 3.75,
-        "bid": 3.7,
+        "price": 3.8,
+        "bid": 3.75,
         "ask": 3.8,
-        "iv": 52.2,
-        "volume": 1986,
+        "iv": 52.0,
+        "volume": 1995,
         "oi": 6539
       },
       {
         "strike": 120.0,
-        "price": 2.5,
-        "bid": 2.46,
-        "ask": 2.5,
-        "iv": 53.5,
-        "volume": 860,
+        "price": 2.57,
+        "bid": 2.54,
+        "ask": 2.6,
+        "iv": 54.1,
+        "volume": 886,
         "oi": 4106
       },
       {
         "strike": 115.0,
-        "price": 1.63,
-        "bid": 1.57,
-        "ask": 1.65,
-        "iv": 55.3,
-        "volume": 515,
+        "price": 1.68,
+        "bid": 1.66,
+        "ask": 1.7,
+        "iv": 55.9,
+        "volume": 573,
         "oi": 2909
       }
     ],
     "iv_stats": {
-      "iv_rank": 26.2,
-      "iv_pct": 85.3,
-      "hv_20": 67.9,
-      "iv_vs_hv": -16.4,
+      "iv_rank": 25.7,
+      "iv_pct": 84.4,
+      "hv_20": 68.0,
+      "iv_vs_hv": -17.1,
       "iv_quality": "Low IV \u2014 good time to buy premium"
     },
     "call_analytics": {
       "strike": 135.0,
-      "premium": 7.73,
-      "bid": 7.7,
-      "ask": 7.8,
-      "iv": 50.2,
-      "volume": 1262,
+      "premium": 7.65,
+      "bid": 7.5,
+      "ask": 7.7,
+      "iv": 50.4,
+      "volume": 1280,
       "oi": 4047,
-      "breakeven": 142.73,
-      "move_to_be": 7.74,
-      "move_to_be_pct": 5.73,
-      "approx_delta": 0.5,
-      "daily_theta": 0.288,
+      "breakeven": 142.65,
+      "move_to_be": 7.8,
+      "move_to_be_pct": 5.78,
+      "approx_delta": 0.49,
+      "daily_theta": 0.286,
       "days_to_danger": 8,
-      "move_for_2x": 15.46,
-      "move_for_2x_pct": 11.45,
-      "max_loss": 773.0,
-      "spread": 0.1,
+      "move_for_2x": 15.61,
+      "move_for_2x_pct": 11.58,
+      "max_loss": 765.0,
+      "spread": 0.2,
       "liq": "Tight",
-      "target_prem": 13.91,
-      "stop_prem": 3.87,
+      "target_prem": 13.77,
+      "stop_prem": 3.83,
       "exit_pct": 80,
       "stop_pct": 50
     },
     "put_analytics": {
       "strike": 130.0,
-      "premium": 5.47,
-      "bid": 5.35,
-      "ask": 5.5,
-      "iv": 50.7,
-      "volume": 1207,
+      "premium": 5.58,
+      "bid": 5.5,
+      "ask": 5.65,
+      "iv": 51.3,
+      "volume": 1225,
       "oi": 4137,
-      "breakeven": 124.53,
-      "move_to_be": 10.46,
-      "move_to_be_pct": 7.75,
+      "breakeven": 124.42,
+      "move_to_be": 10.43,
+      "move_to_be_pct": 7.73,
       "approx_delta": 0.32,
-      "daily_theta": 0.206,
+      "daily_theta": 0.213,
       "days_to_danger": 8,
-      "move_for_2x": 17.09,
-      "move_for_2x_pct": 12.66,
-      "max_loss": 547.0,
+      "move_for_2x": 17.44,
+      "move_for_2x_pct": 12.93,
+      "max_loss": 558.0,
       "spread": 0.15,
       "liq": "Tight",
-      "target_prem": 9.85,
-      "stop_prem": 2.73,
+      "target_prem": 10.04,
+      "stop_prem": 2.79,
       "exit_pct": 80,
       "stop_pct": 50
     }
@@ -501,11 +501,11 @@
   ],
   "alignment": {
     "call_count": 0,
-    "put_count": 1,
+    "put_count": 2,
     "max_signals": 4,
     "call_reasons": [
       {
-        "text": "S1 ICHI: $135.0\u2013$137.2",
+        "text": "S1 ICHI: Below cloud \u00b7 T<135.3",
         "pass": false
       },
       {
@@ -513,29 +513,29 @@
         "pass": false
       },
       {
-        "text": "S3 RSI: RSI 22 \u00b7 wait 45/55",
+        "text": "S3 RSI: RSI 21 \u00b7 wait 45/55",
         "pass": false
       },
       {
-        "text": "S4 MACD: MACD -0.282 \u00b7 RSI22",
+        "text": "S4 MACD: MACD -0.294 \u00b7 RSI21",
         "pass": false
       }
     ],
     "put_reasons": [
       {
-        "text": "S1 ICHI: $135.0\u2013$137.2",
-        "pass": false
+        "text": "S1 ICHI: Below cloud \u00b7 T<135.3",
+        "pass": true
       },
       {
         "text": "S2 KAMA: HLC3<135.7 \u00b7 KAMA\u2193 \u00b7 ER0.16",
         "pass": true
       },
       {
-        "text": "S3 RSI: RSI 22 \u00b7 wait 45/55",
+        "text": "S3 RSI: RSI 21 \u00b7 wait 45/55",
         "pass": false
       },
       {
-        "text": "S4 MACD: MACD -0.282 \u00b7 RSI22",
+        "text": "S4 MACD: MACD -0.294 \u00b7 RSI21",
         "pass": false
       }
     ],
@@ -549,12 +549,12 @@
         "pass": false
       },
       {
-        "text": "Vol 0.49x \u2014 low-vol pullback",
+        "text": "Vol 0.58x \u2014 low-vol pullback",
         "pass": true
       },
       {
-        "text": "Session: CLOSING PUSH",
-        "pass": true
+        "text": "Session: AFTER HOURS",
+        "pass": false
       }
     ],
     "put_context": [
@@ -567,12 +567,12 @@
         "pass": true
       },
       {
-        "text": "Vol 0.49x \u2014 low-vol decline (dead cat)",
+        "text": "Vol 0.58x \u2014 low-vol decline (dead cat)",
         "pass": false
       },
       {
-        "text": "Session: CLOSING PUSH",
-        "pass": true
+        "text": "Session: AFTER HOURS",
+        "pass": false
       }
     ],
     "h1_div": {
@@ -587,10 +587,10 @@
     }
   },
   "verdict": {
-    "verdict": "PUT WATCH (1/4)",
-    "bias": "DEVELOPING",
-    "explanation": "1 bear signal. Need 2+.",
-    "trade_idea": "Weekly reversal candle before calls.",
+    "verdict": "AFTER HOURS \u2014 NO TRADES",
+    "bias": "WAIT",
+    "explanation": "Market closed. Plan tomorrow.",
+    "trade_idea": "Next: Power Window 1:00 PM CT.",
     "level": "none"
   },
   "candles": [
@@ -661,9 +661,9 @@
       "time": "02:55 PM",
       "open": 134.57,
       "high": 135.51,
-      "low": 134.57,
-      "close": 135.01,
-      "volume": 4257256,
+      "low": 134.05,
+      "close": 134.78,
+      "volume": 9145053,
       "bull": true
     }
   ]
